@@ -1,20 +1,21 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# Free Fire Caption Generator 
 
-# Run and deploy your AI Studio app
+Generate viral captions & hashtags for Free Fire, BGMI & PUBG 🚀
 
-This contains everything you need to run your app locally.
+## 🔗 Try Now
+👉 [Free Fire Updates, Redeem Code And Bio codes](https://www.indtanews.com/)
+👉 [Free Fire Caption Tool](https://www.indtanews.com/free-fire-gaming-captions-generator-gaming-tools/)
+👉 [Free Fire Caption Tool](https://captions.indtanews.com)  
+👉 [FF Bio Code](https://ff-biocode.online/)
 
-View your app in AI Studio: https://ai.studio/apps/b61e92c2-d995-4f61-81e1-1dc7518d7eb6
+## 📌 Features
+- Free Fire Bio Code
+- FF Bio Code
+- Viral captions generator  
+- Hashtag suggestions  
+- Multi-game support  
 
-## Run Locally
-
-**Prerequisites:**  Node.js
-
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## ⚙️ Run Locally
+```bash
+npm install
+npm run dev
